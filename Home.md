@@ -7,11 +7,11 @@ Combinations adds the following Accessories:
 * [Band of Thoughness](https://github.com/Kabaril/combinations/wiki/Band-of-Thoughness)
 * [Bone Pile](https://github.com/Kabaril/combinations/wiki/Bone-Pile)
 * [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
-* Charm of Rangers
-* Charm of Summoning
-* Charm of Throwing
-* Charm of Warriors
-* Charm of Wizards
+* [Charm of Rangers](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-rangers)
+* [Charm of Summoning](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-summoning)
+* [Charm of Throwing](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-throwing)
+* [Charm of Warriors](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-warriors)
+* [Charm of Wizards](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-wizards)
 * Gardening Kit
 * Gardening Boots
 * Druid Treads
@@ -22,4 +22,4 @@ Combinations adds the following Accessories:
 * Mirror Necklace
 * Molten Shield
 * Tubular Magiluminescence
-* Charm of true Flight
+* Charm of True Flight
