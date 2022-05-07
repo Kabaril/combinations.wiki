@@ -21,3 +21,4 @@ The Charm of Endurance is a Hardmode accessory which combines the effects of Ban
 
 ## Notes
 * Equipping the Charm of Endurance with either Philosopher's Stone or the Charm of Myths does not cause the cooldown reduction to stack.
+* The Charm of Endurance cannot be equipped with Class Charms
