@@ -1,0 +1,55 @@
+# Class Charms
+
+The Class Charms are Hardmode accessories which combines the effects of Band of Regeneration and Philosopher's Stone and Shackle and grants a class specific buff.
+
+When equipped, Class Charms regenerate 1 health every second and decrease the Potion Sickness debuff duration by 25%. Therefore, 45 seconds after consuming a recovery potion while a Class Charms is equipped, another one can be consumed.
+
+Only one Class Charm can be equipped at once.
+
+
+## Charm of Rangers
+
+The Charm of Rangers gives, when equipped, 5% increased ranged damage and 5% ranged crit chance additional to the effects of the Charm of Endurance.
+
+### Crafting
+
+![Charm Of Rangers](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfRangers/CharmOfRangers.png) =
+![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png) + 3x
+![Diamond](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Diamond.png/revision/latest/scale-to-width-down/18)
+
+#### Links to Ingredients
+* [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
+* [Diamond](https://terraria.fandom.com/wiki/Diamond)
+
+
+## Charm of Summoning
+
+The Charm of Summoning gives, when equipped, 5% increased summon damage and 10% increased whip speed additional to the effects of the Charm of Endurance.
+
+### Crafting
+
+![Charm Of Summoning](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfSummoning/CharmOfSummoning.png) =
+![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png) + 3x
+![Emerald](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6a/Emerald.png/revision/latest/scale-to-width-down/14)
+
+#### Links to Ingredients
+* [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
+* [Emerald](https://terraria.fandom.com/wiki/Emerald)
+
+
+## Charm of Throwing
+
+The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% throwing critical strike chance and 15% increased throwing velocity additional to the effects of the Charm of Endurance.
+
+### Crafting
+
+![Charm Of Throwing](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfThrowing/CharmOfThrowing.png) =
+![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png) + 3x
+![Amber](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/01/Amber.png/revision/latest/scale-to-width-down/18)
+
+#### Links to Ingredients
+* [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
+* [Amber](https://terraria.fandom.com/wiki/Amber)
+
+### Notes
+* Although most Throwing Weapons have been changed to do Ranged Damage, the buffs of the Charm of Throwing still apply
