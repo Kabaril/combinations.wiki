@@ -1,4 +1,4 @@
-# Class Charms
+# Class Charms ![Charm Of Rangers](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfRangers/CharmOfRangers.png) ![Charm Of Summoning](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfSummoning/CharmOfSummoning.png) ![Charm Of Throwing](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfThrowing/CharmOfThrowing.png) ![Charm Of Wizards](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWizards/CharmOfWizards.png) ![Charm Of Warriors](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWarriors/CharmOfWarriors.png)
 
 The Class Charms are Hardmode accessories which combines the effects of Band of Regeneration and Philosopher's Stone and Shackle and grants a class specific buff.
 
@@ -7,7 +7,7 @@ When equipped, Class Charms regenerate 1 health every second and decrease the Po
 Only one Class Charm can be equipped at once.
 
 
-## Charm of Rangers
+## Charm of Rangers ![Charm Of Rangers](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfRangers/CharmOfRangers.png)
 
 The Charm of Rangers gives, when equipped, 5% increased ranged damage and 5% ranged crit chance additional to the effects of the Charm of Endurance.
 
@@ -22,7 +22,7 @@ The Charm of Rangers gives, when equipped, 5% increased ranged damage and 5% ran
 * [Diamond](https://terraria.fandom.com/wiki/Diamond)
 
 
-## Charm of Summoning
+## Charm of Summoning ![Charm Of Summoning](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfSummoning/CharmOfSummoning.png)
 
 The Charm of Summoning gives, when equipped, 5% increased summon damage and 10% increased whip speed additional to the effects of the Charm of Endurance.
 
@@ -37,7 +37,7 @@ The Charm of Summoning gives, when equipped, 5% increased summon damage and 10% 
 * [Emerald](https://terraria.fandom.com/wiki/Emerald)
 
 
-## Charm of Throwing
+## Charm of Throwing ![Charm Of Throwing](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfThrowing/CharmOfThrowing.png)
 
 The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% throwing critical strike chance and 15% increased throwing velocity additional to the effects of the Charm of Endurance.
 
@@ -55,7 +55,7 @@ The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% thr
 * Although most Throwing Weapons have been changed to do Ranged Damage, the buffs of the Charm of Throwing still apply
 
 
-## Charm of Wizards
+## Charm of Wizards ![Charm Of Wizards](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWizards/CharmOfWizards.png)
 
 The Charm of Wizards gives, when equipped, 5% increased magic damage and increases maximum mana by 20 additional to the effects of the Charm of Endurance.
 
@@ -70,7 +70,7 @@ The Charm of Wizards gives, when equipped, 5% increased magic damage and increas
 * [Sapphire](https://terraria.fandom.com/wiki/Sapphire)
 
 
-## Charm of Warriors
+## Charm of Warriors ![Charm Of Warriors](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWarriors/CharmOfWarriors.png)
 
 The Charm of Warriors gives, when equipped, 5% increased melee damage to the effects of the Charm of Endurance. The Charm of Warriors grants a total of 4 defense.
 
