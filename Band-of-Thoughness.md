@@ -11,4 +11,4 @@ When equipped, it regenerates 1 health every second. This effect stacks with the
 * [Shackle](https://terraria.fandom.com/wiki/Shackle)
 
 ## Notes
-* Unlike the Band of Regeneration the Band of Thoughness does stack with the Charm of Myths health regeneration.
+* The Band of Thoughness does stack with the Charm of Myths health regeneration.
