@@ -53,3 +53,33 @@ The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% thr
 
 ### Notes
 * Although most Throwing Weapons have been changed to do Ranged Damage, the buffs of the Charm of Throwing still apply
+
+
+## Charm of Wizards
+
+The Charm of Wizards gives, when equipped, 5% increased magic damage and increases maximum mana by 20 additional to the effects of the Charm of Endurance.
+
+### Crafting
+
+![Charm Of Wizards](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWizards/CharmOfWizards.png) =
+![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png) + 3x
+![Sapphire](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f7/Sapphire.png/revision/latest/scale-to-width-down/18)
+
+#### Links to Ingredients
+* [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
+* [Sapphire](https://terraria.fandom.com/wiki/Sapphire)
+
+
+## Charm of Warriors
+
+The Charm of Warriors gives, when equipped, 5% increased melee damage to the effects of the Charm of Endurance. The Charm of Warriors grants a total of 4 defense.
+
+### Crafting
+
+![Charm Of Warriors](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWarriors/CharmOfWarriors.png) =
+![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png) + 3x
+![Ruby](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a9/Ruby.png/revision/latest/scale-to-width-down/14)
+
+#### Links to Ingredients
+* [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
+* [Ruby](https://terraria.fandom.com/wiki/Ruby)
