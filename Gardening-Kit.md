@@ -1,6 +1,6 @@
 # Gardening Kit ![Gardening Kit](https://github.com/Kabaril/combinations/blob/main/Items/GardeningKit/GardeningKit.png)
 
-When equipped causes flowers to grow when the player walks on regular, Jungle, and Hallowed grass. These flowers are functionally the same as the tall weeds that grow naturally on grass, and drop Seeds and Hay normally. Additionally allows the player to collect Vine Rope when destroying vines.
+The Gardening Kit combines the effects of the Guide to Plant Fiber Cordage and Flower Boots.
 
 ## Crafting
 
