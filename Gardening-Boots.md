@@ -1,6 +1,6 @@
 # Gardening Boots ![Gardening Boots](https://github.com/Kabaril/combinations/blob/main/Items/GardeningBoots/GardeningBoots.png)
 
-The Gardening Kit combines the effects of the Guide to Plant Fiber Cordage, Flower Boots and Spectre Boots.
+The Gardening Boots combine the effects of the Guide to Plant Fiber Cordage, Flower Boots and Spectre Boots.
 
 ## Crafting
 
