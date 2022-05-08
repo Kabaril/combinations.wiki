@@ -1,6 +1,6 @@
 # Gardening Boots ![Gardening Boots](https://github.com/Kabaril/combinations/blob/main/Items/GardeningBoots/GardeningBoots.png)
 
-When equipped causes flowers to grow when the player walks on regular, Jungle, and Hallowed grass. These flowers are functionally the same as the tall weeds that grow naturally on grass, and drop Seeds and Hay normally. Additionally allows the player to collect Vine Rope when destroying vines. Also has the effects of Spectre Boots.
+The Gardening Kit combines the effects of the Guide to Plant Fiber Cordage, Flower Boots and Spectre Boots.
 
 ## Crafting
 
