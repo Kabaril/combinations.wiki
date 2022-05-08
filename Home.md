@@ -12,8 +12,8 @@ Combinations adds the following Accessories:
 * [Charm of Throwing](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-throwing)
 * [Charm of Warriors](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-warriors)
 * [Charm of Wizards](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-wizards)
-* Gardening Kit
-* Gardening Boots
+* [Gardening Kit](https://github.com/Kabaril/combinations/wiki/Gardening-Kit)
+* [Gardening Boots](https://github.com/Kabaril/combinations/wiki/Gardening-Boots)
 * Druid Treads
 * Overgrown Treads
 * Jungle Boots
