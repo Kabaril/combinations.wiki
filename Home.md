@@ -14,9 +14,9 @@ Combinations adds the following Accessories:
 * [Charm of Wizards](https://github.com/Kabaril/combinations/wiki/Class-Charms#charm-of-wizards)
 * [Gardening Kit](https://github.com/Kabaril/combinations/wiki/Gardening-Kit)
 * [Gardening Boots](https://github.com/Kabaril/combinations/wiki/Gardening-Boots)
-* Druid Treads
-* Overgrown Treads
-* Jungle Boots
+* [Druid Treads](https://github.com/Kabaril/combinations/wiki/Druid-Treads)
+* [Overgrown Treads](https://github.com/Kabaril/combinations/wiki/Overgrown-Treads)
+* [Jungle Boots](https://github.com/Kabaril/combinations/wiki/Jungle-Boots)
 * Hunters Mark
 * Magic Arrow
 * Mirror Necklace
