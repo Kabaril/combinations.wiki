@@ -23,3 +23,6 @@ Combinations adds the following Accessories:
 * [Molten Shield](https://github.com/Kabaril/combinations/wiki/Molten-Shield)
 * [Tubular Magiluminescence](https://github.com/Kabaril/combinations/wiki/Tubular-Magiluminescence)
 * [Charm of True Flight](https://github.com/Kabaril/combinations/wiki/Charm-of-True-Flight)
+* [Moon Tablet](https://github.com/Kabaril/combinations/wiki/Moon-Tablet)
+* [Hazardous Enviroment Gear](https://github.com/Kabaril/combinations/wiki/Hazardous-Enviroment-Gear)
+* [Deadly Enviroment Gear](https://github.com/Kabaril/combinations/wiki/Deadly-Enviroment-Gear)
