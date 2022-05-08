@@ -1,6 +1,6 @@
 # Charm of Endurance ![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png)
 
-The Charm of Endurance is a Hardmode accessory which combines the effects of Band of Regeneration and Philosopher's Stone and Shackle. When equipped, it regenerates 1 health every second and decreases the Potion Sickness debuff duration by 25%. Therefore, 45 seconds after consuming a recovery potion while the Charm of Endurance is equipped, another one can be consumed.
+The Charm of Endurance is a Hardmode accessory which combines the effects of Band of Regeneration and Philosopher's Stone and Shackle.
 
 ## Crafting
 
