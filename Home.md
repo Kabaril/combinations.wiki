@@ -17,9 +17,9 @@ Combinations adds the following Accessories:
 * [Druid Treads](https://github.com/Kabaril/combinations/wiki/Druid-Treads)
 * [Overgrown Treads](https://github.com/Kabaril/combinations/wiki/Overgrown-Treads)
 * [Jungle Boots](https://github.com/Kabaril/combinations/wiki/Jungle-Boots)
-* Hunters Mark
-* Magic Arrow
-* Mirror Necklace
-* Molten Shield
-* Tubular Magiluminescence
-* Charm of True Flight
+* [Hunters Mark](https://github.com/Kabaril/combinations/wiki/Hunters-Mark)
+* [Magic Arrow](https://github.com/Kabaril/combinations/wiki/Magic-Arrow)
+* [Mirror Necklace](https://github.com/Kabaril/combinations/wiki/Mirror-Necklace)
+* [Molten Shield](https://github.com/Kabaril/combinations/wiki/Molten-Shield)
+* [Tubular Magiluminescence](https://github.com/Kabaril/combinations/wiki/Tubular-Magiluminescence)
+* [Charm of True Flight](https://github.com/Kabaril/combinations/wiki/Charm-of-True-Flight)
