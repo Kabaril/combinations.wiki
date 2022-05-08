@@ -1,8 +1,6 @@
 # Class Charms ![Charm Of Rangers](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfRangers/CharmOfRangers.png) ![Charm Of Summoning](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfSummoning/CharmOfSummoning.png) ![Charm Of Throwing](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfThrowing/CharmOfThrowing.png) ![Charm Of Wizards](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWizards/CharmOfWizards.png) ![Charm Of Warriors](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWarriors/CharmOfWarriors.png)
 
-The Class Charms are Hardmode accessories which combines the effects of Band of Regeneration and Philosopher's Stone and Shackle and grants a class specific buff.
-
-When equipped, Class Charms regenerate 1 health every second and decrease the Potion Sickness debuff duration by 25%. Therefore, 45 seconds after consuming a recovery potion while a Class Charms is equipped, another one can be consumed.
+The Class Charms are Hardmode accessories which combines the effects of Band of Regeneration and Philosopher's Stone and Shackle and grant a class specific buff.
 
 Only one Class Charm can be equipped at once.
 
