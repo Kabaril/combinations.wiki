@@ -4,6 +4,7 @@ Here you can read about the various Accessories added by Combinations
 
 Combinations adds the following Accessories:
 
+* [Aglet Of The Wind](https://github.com/Kabaril/combinations/wiki/Aglet-Of-The-Wind)
 * [Band of Thoughness](https://github.com/Kabaril/combinations/wiki/Band-of-Thoughness)
 * [Bone Pile](https://github.com/Kabaril/combinations/wiki/Bone-Pile)
 * [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
