@@ -27,3 +27,4 @@ Combinations adds the following Accessories:
 * [Moon Tablet](https://github.com/Kabaril/combinations/wiki/Moon-Tablet)
 * [Hazardous Enviroment Gear](https://github.com/Kabaril/combinations/wiki/Hazardous-Enviroment-Gear)
 * [Deadly Enviroment Gear](https://github.com/Kabaril/combinations/wiki/Deadly-Enviroment-Gear)
+* [Hell Boots](https://github.com/Kabaril/combinations/wiki/Hell-Boots)
