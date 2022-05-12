@@ -8,7 +8,7 @@ Combinations adds the following Accessories:
 
 ---
 
-![BandOfToughness](https://github.com/Kabaril/combinations/blob/main/Items/BandOfToughness/BandOfToughness.png) [Band of Thoughness](https://github.com/Kabaril/combinations/wiki/Band-of-Thoughness)
+![BandOfToughness](https://github.com/Kabaril/combinations/blob/main/Items/BandOfToughness/BandOfToughness.png) [Band of Toughness](https://github.com/Kabaril/combinations/wiki/Band-of-Toughness)
 
 ---
 
