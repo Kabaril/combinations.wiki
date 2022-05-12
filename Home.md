@@ -16,6 +16,10 @@ Combinations adds the following Accessories:
 
 ---
 
+![Builders Pack](https://github.com/Kabaril/combinations/blob/main/Items/BuildersPack/BuildersPack.png) [Builders Pack](https://github.com/Kabaril/combinations/wiki/Builders-Pack)
+
+---
+
 ![Charm Of Endurance](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfEndurance/CharmOfEndurance.png) [Charm of Endurance](https://github.com/Kabaril/combinations/wiki/Charm-of-Endurance)
 
 ---
