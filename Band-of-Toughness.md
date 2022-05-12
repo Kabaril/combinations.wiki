@@ -1,4 +1,4 @@
-# Band of Thoughness ![BandOfToughness](https://github.com/Kabaril/combinations/blob/main/Items/BandOfToughness/BandOfToughness.png)
+# Band of Toughness ![BandOfToughness](https://github.com/Kabaril/combinations/blob/main/Items/BandOfToughness/BandOfToughness.png)
 
 When equipped, it regenerates 1 health every second. This effect stacks with the player's natural health regeneration, but unlike the natural regeneration, does not slow or stop when the player is moving or being attacked. 
 
@@ -11,4 +11,4 @@ When equipped, it regenerates 1 health every second. This effect stacks with the
 * [Shackle](https://terraria.fandom.com/wiki/Shackle)
 
 ## Notes
-* The Band of Thoughness does stack with the Charm of Myths health regeneration.
+* The Band of Toughness does stack with the Charm of Myths health regeneration.
