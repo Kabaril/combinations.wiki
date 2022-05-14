@@ -2,7 +2,7 @@
 
 The Hell Boots combine the effects of the Hellfire Treads and Rocket Boots.
 
-Additionally when in the Underworld, the Hell Boots grant 1 health every second, 4 defense, 10% attack speed, 10% damage and 20% critical stike chance.
+Additionally when in the Underworld, the Hell Boots grant 1 health every second, 4 defense, 10% attack speed, 10% damage and 2% critical stike chance.
 
 ## Crafting
 
