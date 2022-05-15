@@ -44,6 +44,26 @@ Combinations adds the following Accessories:
 
 ---
 
+![Master Throwing Charm](https://github.com/Kabaril/combinations/blob/main/Items/MasterThrowingCharm/MasterThrowingCharm.png) Master Throwing Charm
+
+---
+
+![Nebula Charm](https://github.com/Kabaril/combinations/blob/main/Items/NebulaCharm/NebulaCharm.png) Nebula Charm
+
+---
+
+![Solar Charm](https://github.com/Kabaril/combinations/blob/main/Items/SolarCharm/SolarCharm.png) Solar Charm
+
+---
+
+![Stardust Charm](https://github.com/Kabaril/combinations/blob/main/Items/StardustCharm/StardustCharm.png) Stardust Charm
+
+---
+
+![Vortex Charm](https://github.com/Kabaril/combinations/blob/main/Items/VortexCharm/VortexCharm.png) Vortex Charm
+
+---
+
 ![Gardening Kit](https://github.com/Kabaril/combinations/blob/main/Items/GardeningKit/GardeningKit.png) [Gardening Kit](https://github.com/Kabaril/combinations/wiki/Gardening-Kit)
 
 ---
