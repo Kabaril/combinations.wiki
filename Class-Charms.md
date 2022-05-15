@@ -22,7 +22,7 @@ The Charm of Rangers gives, when equipped, 5% increased ranged damage and 5% ran
 
 ## Charm of Summoning ![Charm Of Summoning](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfSummoning/CharmOfSummoning.png)
 
-The Charm of Summoning gives, when equipped, 5% increased summon damage and 10% increased whip speed additional to the effects of the Charm of Endurance.
+The Charm of Summoning gives, when equipped, 5% increased summon damage and 8% increased whip speed additional to the effects of the Charm of Endurance.
 
 ### Crafting
 
@@ -37,7 +37,7 @@ The Charm of Summoning gives, when equipped, 5% increased summon damage and 10% 
 
 ## Charm of Throwing ![Charm Of Throwing](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfThrowing/CharmOfThrowing.png)
 
-The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% throwing critical strike chance and 15% increased throwing velocity additional to the effects of the Charm of Endurance.
+The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% throwing critical strike chance and 20% increased throwing velocity additional to the effects of the Charm of Endurance.
 
 ### Crafting
 
@@ -51,6 +51,7 @@ The Charm of Throwing gives, when equipped, 8% increased throwing damage, 8% thr
 
 ### Notes
 * Although most Throwing Weapons have been changed to do Ranged Damage, the buffs of the Charm of Throwing still apply
+* Damage is rounded up instead of down, unlike other damage bonuses
 
 
 ## Charm of Wizards ![Charm Of Wizards](https://github.com/Kabaril/combinations/blob/main/Items/CharmOfWizards/CharmOfWizards.png)
