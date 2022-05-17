@@ -44,23 +44,23 @@ Combinations adds the following Accessories:
 
 ---
 
-![Master Throwing Charm](https://github.com/Kabaril/combinations/blob/main/Items/MasterThrowingCharm/MasterThrowingCharm.png) Master Throwing Charm
+![Master Throwing Charm](https://github.com/Kabaril/combinations/blob/main/Items/MasterThrowingCharm/MasterThrowingCharm.png) [Master Throwing Charm](https://github.com/Kabaril/combinations/wiki/Master-Charms#solar-charm-)
 
 ---
 
-![Nebula Charm](https://github.com/Kabaril/combinations/blob/main/Items/NebulaCharm/NebulaCharm.png) Nebula Charm
+![Nebula Charm](https://github.com/Kabaril/combinations/blob/main/Items/NebulaCharm/NebulaCharm.png) [Nebula Charm](https://github.com/Kabaril/combinations/wiki/Master-Charms#nebula-charm-)
 
 ---
 
-![Solar Charm](https://github.com/Kabaril/combinations/blob/main/Items/SolarCharm/SolarCharm.png) Solar Charm
+![Solar Charm](https://github.com/Kabaril/combinations/blob/main/Items/SolarCharm/SolarCharm.png) [Solar Charm](https://github.com/Kabaril/combinations/wiki/Master-Charms#solar-charm-)
 
 ---
 
-![Stardust Charm](https://github.com/Kabaril/combinations/blob/main/Items/StardustCharm/StardustCharm.png) Stardust Charm
+![Stardust Charm](https://github.com/Kabaril/combinations/blob/main/Items/StardustCharm/StardustCharm.png) [Stardust Charm](https://github.com/Kabaril/combinations/wiki/Master-Charms#solar-charm-)
 
 ---
 
-![Vortex Charm](https://github.com/Kabaril/combinations/blob/main/Items/VortexCharm/VortexCharm.png) Vortex Charm
+![Vortex Charm](https://github.com/Kabaril/combinations/blob/main/Items/VortexCharm/VortexCharm.png) [Vortex Charm](https://github.com/Kabaril/combinations/wiki/Master-Charms#solar-charm-)
 
 ---
 
