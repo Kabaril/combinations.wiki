@@ -18,3 +18,6 @@ The Moon Tablet can be further upgraded into the [Celestial Shell](https://terra
 ### Links to Ingredients
 * [Moon Stone](https://terraria.fandom.com/wiki/Moon_Stone)
 * [Moon Charm](https://terraria.fandom.com/wiki/Moon_Charm)
+
+## Notes
+* Item is a Steam Community Idea
