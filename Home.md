@@ -121,3 +121,12 @@ Combinations adds the following Accessories:
 ---
 
 ![Hell Boots](https://github.com/Kabaril/combinations/blob/main/Items/HellBoots/HellBoots.png) [Hell Boots](https://github.com/Kabaril/combinations/wiki/Hell-Boots)
+
+---
+
+![Wilderness Guide](https://github.com/Kabaril/combinations/blob/main/Items/WildernessGuide/WildernessGuide.png) Wilderness Guide
+
+---
+
+![Unholy Abomination](https://github.com/Kabaril/combinations/blob/main/Items/UnholyAbomination/UnholyAbomination.png) Unholy Abomination
+
