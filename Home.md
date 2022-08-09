@@ -124,9 +124,9 @@ Combinations adds the following Accessories:
 
 ---
 
-![Wilderness Guide](https://github.com/Kabaril/combinations/blob/main/Items/WildernessGuide/WildernessGuide.png) Wilderness Guide
+![Wilderness Guide](https://github.com/Kabaril/combinations/blob/main/Items/WildernessGuide/WildernessGuide.png) [Wilderness Guide](https://github.com/Kabaril/combinations/wiki/Wilderness-Guide)
 
 ---
 
-![Unholy Abomination](https://github.com/Kabaril/combinations/blob/main/Items/UnholyAbomination/UnholyAbomination.png) Unholy Abomination
+![Unholy Abomination](https://github.com/Kabaril/combinations/blob/main/Items/UnholyAbomination/UnholyAbomination.png) [Unholy Abomination](https://github.com/Kabaril/combinations/wiki/Unholy-Abomination)
 
