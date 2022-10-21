@@ -130,3 +130,6 @@ Combinations adds the following Accessories:
 
 ![Unholy Abomination](https://github.com/Kabaril/combinations/blob/main/Items/UnholyAbomination/UnholyAbomination.png) [Unholy Abomination](https://github.com/Kabaril/combinations/wiki/Unholy-Abomination)
 
+---
+
+![Slime Shield](https://github.com/Kabaril/combinations/blob/main/Items/SlimeShield/SlimeShield.png) [Slime Shield](https://github.com/Kabaril/combinations/wiki/Slime-Shield)
