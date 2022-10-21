@@ -1,5 +1,7 @@
 # Slime Shield ![Slime Shield](https://github.com/Kabaril/combinations/blob/main/Items/SlimeShield/SlimeShield.png)
 
+The Slime Shield is an Expert Mode-exclusive item.
+
 The Slime Shield combines the effects of the Shield of Cthulhu and Royal Gel.
 
 ## Crafting
