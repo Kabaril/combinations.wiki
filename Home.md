@@ -2,6 +2,8 @@
 
 Here you can read about the various Accessories added by Combinations
 
+If you are looking for help: [Help Overview](https://github.com/Kabaril/combinations/wiki/Help-Overview)
+
 Combinations adds the following Accessories:
 
 ![Aglet Of The Wind](https://github.com/Kabaril/combinations/blob/main/Items/AgletOfTheWind/AgletOfTheWind.png) [Aglet Of The Wind](https://github.com/Kabaril/combinations/wiki/Aglet-Of-The-Wind)
